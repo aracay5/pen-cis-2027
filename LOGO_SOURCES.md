@@ -1,0 +1,199 @@
+# Logo sources
+
+Original logo files are preserved in `assets/logos`. Colors and proportions are retained. Logos identify the sponsors and historical participants supplied for this website; historical logos are not a 2027 speaker lineup.
+
+## FUJITSU
+
+- File: `assets/logos/2026-fujitsu.svg`
+- Source: https://commons.wikimedia.org/wiki/File:Fujitsu-Logo.svg
+- Original asset: https://upload.wikimedia.org/wikipedia/commons/5/53/Fujitsu-Logo.svg
+- Format: svg (200.2 × 97.4)
+
+## Creative Ventures
+
+- File: `assets/logos/2026-creative-ventures.png`
+- Source: https://www.creativeventures.vc/
+- Original asset: https://www.creativeventures.vc/hubfs/Logomark-RedClear.png
+- Format: png (1500 × 627)
+
+## Higher Life Ventures
+
+- File: `assets/logos/2026-higher-life-ventures.svg`
+- Source: https://hlv.vc/
+- Original asset: https://hlv.vc/assets/img/0526334471a0.svg
+- Format: svg (730 × 462)
+
+## Mangusta Capital
+
+- File: `assets/logos/2026-mangusta-capital.svg`
+- Source: https://www.mangustacap.com/
+- Original asset: https://www.mangustacap.com/ (inline SVG)
+- Format: svg (1484.9793992 × 594.6637428)
+
+## GFT Ventures
+
+- File: `assets/logos/2026-gft-ventures.png`
+- Source: https://www.gft.vc/
+- Original asset: https://static.wixstatic.com/media/6dd698_d98ad8e2baae4cf48695f5f03e5f13c0~mv2.png
+- Format: png (5000 × 2229)
+
+## OneWay Ventures
+
+- File: `assets/logos/2026-oneway-ventures.svg`
+- Source: https://www.onewayvc.com/
+- Original asset: https://cdn.prod.website-files.com/63ec07e320f48c7dd6180beb/6425d6261367096824066650_logovc.svg
+- Format: svg (175 × 32)
+
+## Global Innovation Labs
+
+- File: `assets/logos/2026-global-innovation-labs.svg`
+- Source: https://gilabs.co/
+- Original asset: https://gilabs.co/assets/GIL_Signature_Color-BRzI3v1G.svg
+- Format: svg (735.3 × 170.4)
+
+## Arizona Commerce Authority
+
+- File: `assets/logos/2026-arizona-commerce-authority.svg`
+- Source: https://www.azcommerce.com/
+- Original asset: https://azcommerce-prod.azurewebsites.net/media/1542418/aca-website-logo.svg
+- Format: svg (162 × 75.0517)
+
+## Greater Portland
+
+- File: `assets/logos/2026-greater-portland.svg`
+- Source: https://greaterportlandinc.com/
+- Original asset: https://secure-cdn.scdn6.secure.raxcdn.com/media/userfiles/subsite_214/images/layout/gpi-logo-rev1a.svg
+- Format: svg (196.6 × 53.1)
+
+## Playground
+
+- File: `assets/logos/2026-playground-symbol.svg`
+- Source: https://playground.vc/
+- Original asset: https://cdn.prod.website-files.com/67a0cf547fd16e142c2fba80/67a313441369d4566db3b44e_playground-logo-symbol.svg
+- Format: svg (28 × 36)
+
+## SelectFlorida
+
+- File: `assets/logos/2026-select-florida.svg`
+- Source: https://selectflorida.org/
+- Original asset: https://selectflorida.org/wp-content/themes/select-florida/dist/svg/sprite.symbol.svg?v=1705369519#florida-logo
+- Format: svg (382.05 × 34.56)
+
+## Idaho Commerce
+
+- File: `assets/logos/2026-idaho-commerce-white-300.png`
+- Source: https://commerce.idaho.gov/
+- Original asset: https://commerce.idaho.gov/wp-content/uploads/2025/11/Idaho-Commerce-Logo_white-300x185.png
+- Format: png (300 × 185)
+
+## Ministry of SMEs and Startups
+
+- File: `assets/logos/sponsors-mss.svg`
+- Source: https://www.mss.go.kr/site/eng/main.do
+- Original asset: https://www.mss.go.kr/images/eng/head_logo_eng.svg
+- Format: svg (173 × 45)
+
+## Lowenstein Sandler
+
+- File: `assets/logos/sponsors-lowenstein-sandler-sticky.svg`
+- Source: https://www.lowenstein.com/
+- Original asset: https://www.lowenstein.com/media/5105/logo-sticky.svg
+- Format: svg (287 × 85)
+
+## Dassault Systèmes
+
+- File: `assets/logos/sponsors-dassault-systemes.svg`
+- Source: https://www.3ds.com/
+- Original asset: https://menu.3ds.com/assets/img/logo/3ds-dark.svg
+- Format: svg (108 × 33)
+
+## KISED
+
+- File: `assets/logos/sponsors-kised-highres.png`
+- Source: https://www.kised.or.kr/menu.es?mid=a10611000000
+- Original asset: https://www.kised.or.kr/boardDownload.es?bid=0008&list_no=1000&seq=4
+- Format: png (4534 × 1035)
+
+## AWS
+
+- File: `assets/logos/previous-aws.svg`
+- Source: https://aws.amazon.com/
+- Original asset: inline SVG on official homepage
+- Format: svg (477.88 × 295.8)
+
+## BOSCH
+
+- File: `assets/logos/previous-bosch.svg`
+- Source: https://www.bosch.com/
+- Original asset: inline SVG on official homepage
+- Format: svg (433 × 97)
+
+## Applied Ventures
+
+- File: `assets/logos/previous-applied-ventures.png`
+- Source: https://www.appliedmaterials.com/us/en/applied-ventures.html
+- Original asset: https://www.appliedmaterials.com/content/dam/site/company/a-v/img/AV_Logo_RGB_primary_notag.png
+- Format: png (3840 × 2485)
+
+## LG Technology Ventures
+
+- File: `assets/logos/previous-lg-technology-ventures.svg`
+- Source: https://www.lgtechventures.com/
+- Original asset: https://cdn.sanity.io/files/w4nitkja/production/517529dbad247adeb35b9941fbc0870ff4e75031.svg
+- Format: svg (202 × 21)
+
+## TDK Ventures
+
+- File: `assets/logos/previous-tdk-ventures-blue.png`
+- Source: https://tdk-ventures.com/
+- Original asset: https://tdk-ventures.com/wp-content/uploads/2025/11/Logo-Horizontal-Blue-v3-2.png
+- Format: png (913 × 97)
+
+## Microsoft
+
+- File: `assets/logos/previous-microsoft.svg`
+- Source: https://commons.wikimedia.org/wiki/File:Microsoft_logo_(2012).svg
+- Original asset: https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft_logo_(2012).svg
+- Format: svg (337.6 × 72)
+
+## SONY
+
+- File: `assets/logos/previous-sony-black.svg`
+- Source: https://commons.wikimedia.org/wiki/File:Sony_logo.svg
+- Original asset: https://commons.wikimedia.org/wiki/Special:FilePath/Sony_logo.svg
+- Format: svg (1280 × 225.27997)
+
+## HP Tech Ventures
+
+- File: `assets/logos/previous-hp-tech-ventures-large.png`
+- Source: https://hptechventures.com/
+- Original asset: https://hptechventures.com/wp-content/uploads/2018/06/HPTechVentures-tinypng.png
+- Format: png (1342 × 450)
+
+## Deutsche Bank
+
+- File: `assets/logos/previous-deutsche-bank.svg`
+- Source: https://commons.wikimedia.org/wiki/File:Deutsche_Bank_logo_without_wordmark.svg
+- Original asset: https://commons.wikimedia.org/wiki/Special:FilePath/Deutsche_Bank_logo_without_wordmark.svg
+- Format: svg (150 × 150)
+
+## SOSV
+
+- File: `assets/logos/previous-sosv.svg`
+- Source: https://sosv.com/
+- Original asset: https://sosv.com/wp-content/uploads/2022/06/sosv-logo-black.svg
+- Format: svg (434.9 × 188.2)
+
+## Honda Innovations
+
+- File: `assets/logos/previous-honda-innovations.jpg`
+- Source: https://hondanews.com/en-US/releases/release-b9aaf60d919f4c17898d7ce41eea0e1e/photos/0
+- Original asset: https://wieck-honda-production.s3.amazonaws.com/photos/009c3e820c62f7a1edbdaac5239af56427eecd66/preview-928x522.jpg
+- Format: jpg (926 × 219)
+
+## GSV Ventures
+
+- File: `assets/logos/previous-gsv-ventures.png`
+- Source: https://gsv.ventures/
+- Original asset: https://gsv.ventures/wp-content/uploads/2026/01/Nav_GSV-Ventures-Logo.png
+- Format: png (528 × 119)
