@@ -197,3 +197,51 @@ Original logo files are preserved in `assets/logos`. Colors and proportions are 
 - Source: https://gsv.ventures/
 - Original asset: https://gsv.ventures/wp-content/uploads/2026/01/Nav_GSV-Ventures-Logo.png
 - Format: png (528 × 119)
+
+# Additional Historical Logos
+
+## Presidio Ventures
+
+- File: `assets/logos/history-presidio-ventures.png`
+- Source: https://presidio-ventures.com/
+- Original asset: https://presidio-ventures.com/wp-content/uploads/2026/05/PVI_logo_Stacked-1.png
+- Format: png (1674 × 521)
+
+## Riverwood Capital
+
+- File: `assets/logos/history-riverwood-capital.png`
+- Source: https://www.riverwoodcapital.com/
+- Original asset: https://www.riverwoodcapital.com/wp-content/themes/riverwood/images/riverwood_capital_logo_2019_2x.png
+- Format: png (350 × 111)
+
+## ASUS
+
+- File: `assets/logos/history-asus.svg`
+- Source: https://www.asus.com/
+- Original asset: https://www.asus.com/media/img/2017/images/n-logo-asus.svg
+- Format: svg (400 × 84)
+
+## World Trade Center Utah
+
+- File: `assets/logos/history-world-trade-center-utah.png`
+- Source: https://www.wtcutah.com/
+- Original asset: https://images.squarespace-cdn.com/content/v1/639a49e7786a023f8de501d1/796b64bf-5b8a-40e7-a475-e7fc17859566/WTCUtah_Logo_RedRock.png
+- Format: png (803 × 122)
+
+## Applied Materials
+
+- File: `assets/logos/history-applied-materials-legacy.svg`
+- Source: https://commons.wikimedia.org/wiki/File:Applied_Materials_Inc._Logo.svg
+- Original asset: https://upload.wikimedia.org/wikipedia/commons/7/7e/Applied_Materials_Inc._Logo.svg
+- Format: svg (178.791 × 45.092)
+
+Legacy parent corporate logo uploaded2010, suitable for2024 history. Company refreshed brand inOctober2025. Official site inaccessible; original vector fromWikimedia; unchanged.
+
+## Cimbal Capital Group
+
+- File: `assets/logos/history-cimbal-wix.jpeg`
+- Source: https://www.pen-cis.com/about-pen-global-corporation-forum
+- Original asset: https://static.wixstatic.com/media/231c00_1eaf72b599bc40bcb4f9f79bb6a224ac~mv2.jpeg
+- Format: jpeg (200 × 200)
+
+Native Wix original from company-managed PEN CIS site; not resized or upscaled. Official Cimbal logo mark is only100×100. Display no larger than100 CSSpx for2x density.
