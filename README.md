@@ -48,3 +48,8 @@ PEN Corporate Innovation Summit 2027 웹사이트 검토본입니다.
 ## 공개 문구 기준
 
 모든 과거 행사 카드의 항목은 Program Highlights / Participating Organizations로 통일합니다. 기관명은 로고로 표시하고, 내부 운영 자료의 출처 설명은 공개 화면에 표시하지 않습니다. 이후 수정 기준은 CONTENT_GUIDELINES.md를 따릅니다.
+
+## 지도 및 행사장 사진
+
+위치 섹션에 Google Maps 임베드, 길찾기 링크와 Plug and Play 공식 Sunnyvale HQ 사진을 포함했습니다. 출처는 VENUE_SOURCES.md에 기록했습니다. GitHub Pages 연결은 저장소 공개 여부 확인 후 진행합니다.
+
