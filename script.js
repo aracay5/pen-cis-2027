@@ -37,7 +37,7 @@ if(!motionPreference.matches && 'IntersectionObserver' in window){
   });
   heading.classList.add('motion-heading');
  });
- const targets=document.querySelectorAll('.motion-heading,.eyebrow,.track-grid article,.numbers>div,.edition,.venue-photo-banner,.event-organizer');
+ const targets=document.querySelectorAll('.motion-heading,.eyebrow,.track-grid article,.numbers>div,.edition,.venue-photo-banner');
  const observer=new IntersectionObserver(entries=>{
   entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}});
  },{threshold:0.12});
