@@ -245,3 +245,9 @@ Legacy parent corporate logo uploaded2010, suitable for2024 history. Company ref
 - Format: jpeg (200 × 200)
 
 Native Wix original from company-managed PEN CIS site; not resized or upscaled. Official Cimbal logo mark is only100×100. Display no larger than100 CSSpx for2x density.
+
+## PEN Ventures
+
+- File: `assets/pen-ventures-logo.png`
+- Source: organizer-supplied 펜벤처스코리아 로고.png
+- Original supplied PNG preserved. Used in the footer and organizer identification in the RSVP/contact section. Colors and aspect ratio retained.

@@ -18,3 +18,30 @@ function render(hall='all'){
 }
 document.querySelectorAll('[data-hall]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-hall]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});render(button.dataset.hall);}));
 render();
+
+// Progressive enhancement: content remains readable without JavaScript or motion.
+const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
+if(!motionPreference.matches && 'IntersectionObserver' in window){
+ document.querySelectorAll('.section h2, .track-grid h3').forEach(heading=>{
+  let index=0;
+  const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT);
+  const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+  nodes.forEach(node=>{
+   const fragment=document.createDocumentFragment();
+   node.textContent.split(/(\s+)/).forEach(word=>{
+    if(!word.trim()){fragment.append(document.createTextNode(word));return;}
+    const span=document.createElement('span');span.className='motion-word';
+    span.textContent=word;span.style.setProperty('--word-delay',`${Math.min(index++,9)*55}ms`);
+    fragment.append(span);
+   });node.replaceWith(fragment);
+  });
+  heading.classList.add('motion-heading');
+ });
+ const targets=document.querySelectorAll('.motion-heading,.eyebrow,.track-grid article,.numbers>div,.edition,.venue-photo-banner,.event-organizer');
+ const observer=new IntersectionObserver(entries=>{
+  entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}});
+ },{threshold:0.12});
+ targets.forEach((target,index)=>{target.classList.add('motion-reveal');target.style.setProperty('--reveal-delay',`${target.matches('.track-grid article,.numbers>div')?index%4*80:0}ms`);observer.observe(target);});
+ document.documentElement.classList.add('motion-ready');
+ motionPreference.addEventListener('change',event=>{if(event.matches){observer.disconnect();targets.forEach(target=>target.classList.add('is-visible'));document.documentElement.classList.remove('motion-ready');}},{once:true});
+}
