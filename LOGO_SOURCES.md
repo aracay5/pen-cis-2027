@@ -251,3 +251,14 @@ Native Wix original from company-managed PEN CIS site; not resized or upscaled. 
 - File: `assets/pen-ventures-logo.png`
 - Source: organizer-supplied 펜벤처스코리아 로고.png
 - Original supplied PNG preserved. Used in the footer and organizer identification in the RSVP/contact section. Colors and aspect ratio retained.
+
+## Confirmed 2026 participants — December 15, 2026
+
+The event owner supplied the authoritative 16-organization list. The community grid follows that order. The 2026 history card shows the first eight and links to the complete grid. Other years and 2027 sponsors are unchanged.
+
+- Acario Innovation: https://acarioinnovation.com/ — unchanged official asset: https://acarioinnovation.com/wp-content/uploads/2021/08/acario-logo-header@2x.png
+- H.I.S. Americas: https://www.his-americas.com/home — unchanged official asset: https://images.squarespace-cdn.com/content/v1/64b5e8e8a7e7b267d329d42e/8f928a46-58b7-44e6-a374-dcb67e231931/01_HIS_logo_RGB_Main_Blue.png?format=1500w
+- ANA Future Frontier Fund: https://www.anahd-cvc.com/en — unchanged official asset: https://static.wixstatic.com/media/b142ad_84dfaf901a9740f1a8d87651fe14951f~mv2.jpg
+- Third Prime: https://www.thirdprime.vc/ — unchanged official asset: https://cdn.prod.website-files.com/652d19bfe51ee095a84ee3ef/652d3277b24ea20730aba741_tp-logo.svg
+- Auster Fund: https://www.austerfund.com/ — unchanged official asset: https://www.austerfund.com/wp-content/uploads/2023/02/auster-logo-dark.svg
+- ChooseNJ: https://choosenj.com/digital-assets/ — unchanged official asset: https://choosenj.com/wp-content/uploads/2024/03/CNJ-logo-color.svg
