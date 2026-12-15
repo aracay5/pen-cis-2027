@@ -336,3 +336,7 @@ Historical assets remain unchanged; the current official brand asset is used whe
 - 3Laws: https://www.prnewswire.com/news-releases/3laws-secures-4-1m-in-seed-funding-to-enable-safe-unsupervised-robot-operation-in-dynamic-environments-302266960.html — asset: https://mma.prnewswire.com/media/2522604/3Laws_Robotics.jpg
 - KDB Bank: https://www.kdb.co.kr/BZCOWS00N00.act?_mnuId=IHIHIR0006&wcmsPath=%2Fhmp%2Fch%2Fbi%2Fbi%2FCHBIBI0500.html — asset: https://www.kdb.co.kr/wcmscontents/ci/2025_KDB_CI_Eng_PNG.zip — Unchanged English wordmark PNG extracted from official CI download.
 - Sandbox: https://www.newswire.ca/news-releases/the-sandbox-opens-pre-registration-for-the-sandbox-next-mobile-playtest-built-on-unreal-engine-814827408.html — asset: https://mma.prnewswire.com/media/2937361/The_Sandbox_logo_black_Logo_Logo.jpg — The Sandbox metaverse wordmark, black block lettering with cyan diamond accents, visually matches original PEN flyer. Not Sandbox Network/SBX.
+
+## Venture Dock — 2027 Co-Host
+
+Confirmed by the organizer on December 15, 2026. Official source: https://venturedock.com/assets/uploads/2025/07/Layer_1.png (327 × 270). The website SVG is a contour-traced adaptation of that official mark, preserving its symbol, lettering and brand colors; it is not an official brand-master vector file. Used separately from 2027 Sponsors and historical participants.
