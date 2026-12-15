@@ -46,7 +46,7 @@ if(participantTabs.length){
   });
  });
  const hashYear=()=>location.hash.replace('#participants-','');
- showParticipantYear(participantTabs.some(tab=>tab.dataset.participantYear===hashYear())?hashYear():'2026');
+ showParticipantYear(participantTabs.some(tab=>tab.dataset.participantYear===hashYear())?hashYear():'all');
  window.addEventListener('hashchange',()=>showParticipantYear(hashYear()));
  document.querySelectorAll('a[href^="#participants-"]').forEach(link=>link.addEventListener('click',event=>{
   const year=link.getAttribute('href').replace('#participants-','');
