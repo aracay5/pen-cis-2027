@@ -19,6 +19,43 @@ function render(hall='all'){
 document.querySelectorAll('[data-hall]').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('[data-hall]').forEach(b=>{b.classList.toggle('active',b===button);b.setAttribute('aria-pressed',String(b===button));});render(button.dataset.hall);}));
 render();
 
+// Year selection progressively enhances the full, crawlable logo archive.
+const participantTabs=[...document.querySelectorAll('[data-participant-year]')];
+const participantPanels=[...document.querySelectorAll('[data-participant-panel]')];
+function showParticipantYear(year,focus=false){
+ if(!participantTabs.some(tab=>tab.dataset.participantYear===year))return;
+ participantTabs.forEach(tab=>{
+  const active=tab.dataset.participantYear===year;
+  tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;
+  if(active&&focus)tab.focus();
+ });
+ participantPanels.forEach(panel=>{panel.hidden=panel.dataset.participantPanel!==year;});
+}
+if(participantTabs.length){
+ document.querySelector('.participant-tabs').setAttribute('role','tablist');
+ participantPanels.forEach(panel=>{panel.setAttribute('role','tabpanel');panel.setAttribute('aria-labelledby','participants-tab-'+panel.dataset.participantPanel);});
+ participantTabs.forEach((tab,index)=>{
+  const year=tab.dataset.participantYear;
+  tab.setAttribute('role','tab');tab.setAttribute('aria-controls','participants-'+year);
+  tab.addEventListener('click',()=>{showParticipantYear(year);history.replaceState(null,'','#participants-'+year);});
+  tab.addEventListener('keydown',event=>{
+   let next;if(event.key==='ArrowRight')next=(index+1)%participantTabs.length;
+   else if(event.key==='ArrowLeft')next=(index+participantTabs.length-1)%participantTabs.length;
+   else if(event.key==='Home')next=0;else if(event.key==='End')next=participantTabs.length-1;else return;
+   event.preventDefault();participantTabs[next].click();participantTabs[next].focus();
+  });
+ });
+ const hashYear=()=>location.hash.replace('#participants-','');
+ showParticipantYear(participantTabs.some(tab=>tab.dataset.participantYear===hashYear())?hashYear():'2026');
+ window.addEventListener('hashchange',()=>showParticipantYear(hashYear()));
+ document.querySelectorAll('a[href^="#participants-"]').forEach(link=>link.addEventListener('click',event=>{
+  const year=link.getAttribute('href').replace('#participants-','');
+  if(!participantTabs.some(tab=>tab.dataset.participantYear===year))return;
+  event.preventDefault();showParticipantYear(year);history.pushState(null,'','#participants-'+year);
+  document.querySelector('.participant-archive').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});
+ }));
+}
+
 // Progressive enhancement: content remains readable without JavaScript or motion.
 const motionPreference=window.matchMedia('(prefers-reduced-motion: reduce)');
 if(!motionPreference.matches && 'IntersectionObserver' in window){
