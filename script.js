@@ -7,10 +7,10 @@ const rows=[
 {time:'12:00–12:50 PM',name:'Reverse Pitches',detail:'VCs, agencies, state governments & service providers · 10 × 5 min'},
 {time:'12:50–1:10 PM',name:'Break',detail:''},
 {group:'AFTERNOON',tracks:['1F · Advanced Tech & Robotics','2F · Greentech & Social Impact']},
-{time:'1:10–1:30 PM',name:'Panel Talk',detail:'Technology track panel discussion'},
-{time:'1:30–2:50 PM',name:'Startup Pitches',detail:'15 startups × 5 min'},
-{time:'2:50–3:40 PM',name:'Reverse Pitches',detail:'VCs, agencies, state governments & service providers · 10 × 5 min'},
-{time:'3:40–4:00 PM',name:'Sponsor Insights',detail:'Reverse pitches by sponsors & service providers'},
+{time:'1:10–1:30 PM',name:'Keynote',detail:'Technology track keynote'},
+{time:'1:30–1:50 PM',name:'Panel Talk',detail:'Technology track panel discussion'},
+{time:'1:50–3:10 PM',name:'Startup Pitches',detail:'15 startups × 5 min'},
+{time:'3:10–4:00 PM',name:'Reverse Pitches',detail:'VCs, agencies, state governments & service providers · 10 × 5 min'},
 {time:'4:00–6:00 PM',name:'Networking',detail:'US–APAC networking'}];
 const schedule=document.querySelector('#schedule');
 function render(hall='all'){
