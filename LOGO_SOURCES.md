@@ -344,3 +344,19 @@ Confirmed by the organizer on December 15, 2026. Official source: https://ventur
 ## Venture Dock role update — December 22, 2026
 
 Organizer confirmed Venture Dock as a Sponsor, superseding the previous Co-Host designation. Current website and poster/flyer labels now use Sponsor. Legacy asset filenames are retained for compatibility.
+
+## 2027 Participating Organizations
+
+Organization list supplied by the organizer. No names or job titles published. ASUS, Plug and Play, Presidio Ventures and Mangusta Capital reuse previously sourced originals.
+
+- Lam Capital (Lam Research): https://emerald.vc/lam-capital-joins-emeralds-industrial-transformation-fund-as-a-limited-partner/ — https://cdn.emerald.vc/2023/09/LAMCapital.png
+- ClickHouse: https://clickhouse.com/ — https://clickhouse.com/static/brand-assets/clickhouse-logo.zip
+- SBI Holdings: https://commons.wikimedia.org/wiki/File:SBI_Holdings_logo.svg — https://upload.wikimedia.org/wikipedia/commons/6/6a/SBI_Holdings_logo.svg
+- Scale Asia Ventures: https://www.sav.vc/ — Inline official navigation SVG
+- Astellas Venture Management: https://www.astellasventure.com/content/experience-fragments/astellas-venture/corporate/global/global/en/site/header-nav/master/_jcr_content/root/global_nav_copy_copy/logoimage.coreimg.svg/1759511994822/astellas-venture-header-logo.svg — https://www.astellasventure.com/content/experience-fragments/astellas-venture/corporate/global/global/en/site/header-nav/master/_jcr_content/root/global_nav_copy_copy/logoimage.coreimg.svg/1759511994822/astellas-venture-header-logo.svg
+- Celltrion: https://www.celltrion.com/front/assets/common/images/download/celltrion_CI.png — https://www.celltrion.com/front/assets/common/images/download/celltrion_CI.png
+- Shimadzu: https://www.shimadzu.com/profiles/shimadzu_corporate/themes/shimadzu_corporate/images/common/logo.png — https://www.shimadzu.com/profiles/shimadzu_corporate/themes/shimadzu_corporate/images/common/logo.png
+- Nuvini: https://ir.nuvini.ai/images/nuvini-logo-white.png — https://ir.nuvini.ai/images/nuvini-logo-white.png
+- GFR Fund: https://gfrfund.com/hubfs/white-01-Logo%20Transparency-1.webp — https://gfrfund.com/hubfs/white-01-Logo%20Transparency-1.webp
+- Mighty Capital: https://mighty.capital/wp-content/uploads/2024/10/logo.svg — https://mighty.capital/wp-content/uploads/2024/10/logo.svg
+- ATLATL: https://www.atlatl.center/about/ — https://www.atlatl.center/wp-content/uploads/2022/08/atlatl-logo.png (326 × 90 official source). Replaces the initial i Ventures entry.

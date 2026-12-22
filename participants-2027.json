@@ -1,0 +1,66 @@
+{
+  "organizations": [
+    {
+      "name": "Lam Capital (Lam Research)",
+      "logo": "assets/logos/2027-lam-capital.png"
+    },
+    {
+      "name": "ASUS",
+      "logo": "assets/logos/history-asus.svg"
+    },
+    {
+      "name": "ClickHouse",
+      "logo": "assets/logos/2027-clickhouse.svg"
+    },
+    {
+      "name": "Plug and Play",
+      "logo": "assets/logos/update-plug-and-play.svg"
+    },
+    {
+      "name": "SBI Holdings",
+      "logo": "assets/logos/2027-sbi-holdings.svg"
+    },
+    {
+      "name": "Astellas Venture Management",
+      "logo": "assets/logos/2027-astellas-venture.svg"
+    },
+    {
+      "name": "Celltrion",
+      "logo": "assets/logos/2027-celltrion.png"
+    },
+    {
+      "name": "Presidio Ventures (Sumitomo)",
+      "logo": "assets/logos/history-presidio-ventures.png"
+    },
+    {
+      "name": "Shimadzu",
+      "logo": "assets/logos/2027-shimadzu.png"
+    },
+    {
+      "name": "Scale Asia Ventures",
+      "logo": "assets/logos/2027-scale-asia-ventures.svg"
+    },
+    {
+      "name": "Mangusta Capital",
+      "logo": "assets/logos/2026-mangusta-capital.svg"
+    },
+    {
+      "name": "Nuvini",
+      "logo": "assets/logos/2027-nuvini.png",
+      "dark": true
+    },
+    {
+      "name": "GFR Fund",
+      "logo": "assets/logos/2027-gfr-fund.webp",
+      "dark": true
+    },
+    {
+      "name": "Mighty Capital",
+      "logo": "assets/logos/2027-mighty-capital.svg"
+    },
+    {
+      "name": "ATLATL",
+      "logo": "assets/logos/2027-atlatl.png"
+    }
+  ]
+}
