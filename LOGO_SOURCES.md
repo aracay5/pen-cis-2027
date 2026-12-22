@@ -388,3 +388,4 @@ Organization list supplied by the organizer. No names or job titles published. A
 - **Economic Development New Mexico** — `assets/logos/2027-new-mexico.png`: https://edd.newmexico.gov/ · https://edd.newmexico.gov/wp-content/uploads/2026/02/EDNM-logo-RGB.png
 
 
+- **True Global Ventures** — `assets/logos/2027-true-global-ventures.png`: https://trueglobalventures.com/ · https://trueglobalventures.com/__l5e/assets-v1/1f9a8272-6099-4cd3-b265-8dc2f7e814ca/tgv-logo.png
