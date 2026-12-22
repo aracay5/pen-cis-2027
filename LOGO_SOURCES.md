@@ -340,3 +340,7 @@ Historical assets remain unchanged; the current official brand asset is used whe
 ## Venture Dock — 2027 Co-Host
 
 Confirmed by the organizer on December 15, 2026. Official source: https://venturedock.com/assets/uploads/2025/07/Layer_1.png (327 × 270). The website SVG is a contour-traced adaptation of that official mark, preserving its symbol, lettering and brand colors; it is not an official brand-master vector file. Used separately from 2027 Sponsors and historical participants.
+
+## Venture Dock role update — December 22, 2026
+
+Organizer confirmed Venture Dock as a Sponsor, superseding the previous Co-Host designation. Current website and poster/flyer labels now use Sponsor. Legacy asset filenames are retained for compatibility.
