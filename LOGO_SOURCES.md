@@ -360,3 +360,34 @@ Organization list supplied by the organizer. No names or job titles published. A
 - GFR Fund: https://gfrfund.com/hubfs/white-01-Logo%20Transparency-1.webp — https://gfrfund.com/hubfs/white-01-Logo%20Transparency-1.webp
 - Mighty Capital: https://mighty.capital/wp-content/uploads/2024/10/logo.svg — https://mighty.capital/wp-content/uploads/2024/10/logo.svg
 - ATLATL: https://www.atlatl.center/about/ — https://www.atlatl.center/wp-content/uploads/2022/08/atlatl-logo.png (326 × 90 official source). Replaces the initial i Ventures entry.
+
+
+## Additional 2027 Participating Organization Logo Sources
+
+- **SK chemicals America** — `assets/logos/2027-sk-chemicals.png`: https://www.skchemicals.com/en/prcenter/symbol01.aspx · Official English full-color artwork, rasterized from the downloadable vector; American office: https://www.skchemicals.com/en/about/abo_place02.aspx
+
+- **Sustainable Impact Capital** — `assets/logos/2027-sic.png`: https://sicglobal.net/ · https://substack-post-media.s3.amazonaws.com/public/images/2a9548c9-8821-41d0-9f7c-21194f09912e_256x256.png
+
+- **Greensward Ventures** — `assets/logos/2027-greensward.png`: https://greenswardvc.com/ · https://greenswardvc.com/wp-content/uploads/2026/01/greensward-venture-logo-e1768498694431.png
+
+- **Log Investment** — `assets/logos/2027-log.svg`: https://www.loginv.co.kr/en · https://www.loginv.co.kr/logo.svg
+
+- **EnvisionX Capital** — `assets/logos/2027-envisionx.webp`: https://www.envisionxcapital.com/ · https://static.wixstatic.com/media/4242eb_fc287c7541ee4b9091734b4228973cd4~mv2.webp
+
+- **Muirwoods Ventures** — `assets/logos/2027-muirwoods.png`: https://kr.linkedin.com/company/muirwoods-ventures · Official company profile image
+
+- **Citta Capital** — `assets/logos/2027-citta.png`: https://cittacapital.com/ · Official website’s header wordmark captured at 4×
+
+- **InterVia Partners** — `assets/logos/2027-intervia.png`: https://intervia.vc/ · Official website’s header wordmark captured at 4×
+
+- **Global Chamber** — `assets/logos/2027-global-chamber.png`: https://www.globalchamber.org/ · https://www.globalchamber.org/graphics/design/logo.png
+
+- **Montana Department of Commerce** — `assets/logos/2027-montana.png`: https://commerce.mt.gov/Public-Participation/Commerce-Brand · https://commerce.mt.gov/_uploads/public-participation/commerce-brand/Secondary-Commerce-Black.png
+
+- **Colorado OEDIT** — `assets/logos/2027-colorado.png`: https://www.sourcehere.com/company/124 · https://www.sourcehere.com/images/companies/124/logos/co-logo.png
+
+- **Economic Development New Mexico** — `assets/logos/2027-new-mexico.png`: https://edd.newmexico.gov/ · https://edd.newmexico.gov/wp-content/uploads/2026/02/EDNM-logo-RGB.png
+
+- **Orange County Business Council** — `assets/logos/2027-ocbc.png`: https://www.prnewswire.com/news-releases/ocbc-launches-reopen-oc-safely-as-a-resource-to-help-oc-businesses-safely-reopen-301067477.html · https://mma.prnewswire.com/media/1174343/OCBC_Logo.jpg?p=facebook
+
+- **Left Lane Capital** — `assets/logos/2027-left-lane.svg`: https://www.leftlane.com/ · https://cdn.prod.website-files.com/60f1a7dcfadff39642c48e55/610dafbde53d992d413d6d70_LeftLane_Adjusted%201.svg

@@ -61,6 +61,63 @@
     {
       "name": "ATLATL",
       "logo": "assets/logos/2027-atlatl.png"
+    },
+    {
+      "name": "SK chemicals America",
+      "logo": "assets/logos/2027-sk-chemicals.png"
+    },
+    {
+      "name": "Sustainable Impact Capital",
+      "logo": "assets/logos/2027-sic.png"
+    },
+    {
+      "name": "Greensward Ventures",
+      "logo": "assets/logos/2027-greensward.png"
+    },
+    {
+      "name": "Log Investment",
+      "logo": "assets/logos/2027-log.svg"
+    },
+    {
+      "name": "EnvisionX Capital",
+      "logo": "assets/logos/2027-envisionx.webp"
+    },
+    {
+      "name": "Muirwoods Ventures",
+      "logo": "assets/logos/2027-muirwoods.png"
+    },
+    {
+      "name": "Citta Capital",
+      "logo": "assets/logos/2027-citta.png"
+    },
+    {
+      "name": "InterVia Partners",
+      "logo": "assets/logos/2027-intervia.png",
+      "dark": true
+    },
+    {
+      "name": "Global Chamber",
+      "logo": "assets/logos/2027-global-chamber.png"
+    },
+    {
+      "name": "Montana Department of Commerce",
+      "logo": "assets/logos/2027-montana.png"
+    },
+    {
+      "name": "Colorado OEDIT",
+      "logo": "assets/logos/2027-colorado.png"
+    },
+    {
+      "name": "Economic Development New Mexico",
+      "logo": "assets/logos/2027-new-mexico.png"
+    },
+    {
+      "name": "Orange County Business Council",
+      "logo": "assets/logos/2027-ocbc.png"
+    },
+    {
+      "name": "Left Lane Capital",
+      "logo": "assets/logos/2027-left-lane.svg"
     }
   ]
 }
