@@ -384,10 +384,7 @@ Organization list supplied by the organizer. No names or job titles published. A
 
 - **Montana Department of Commerce** — `assets/logos/2027-montana.png`: https://commerce.mt.gov/Public-Participation/Commerce-Brand · https://commerce.mt.gov/_uploads/public-participation/commerce-brand/Secondary-Commerce-Black.png
 
-- **Colorado OEDIT** — `assets/logos/2027-colorado.png`: https://www.sourcehere.com/company/124 · https://www.sourcehere.com/images/companies/124/logos/co-logo.png
 
 - **Economic Development New Mexico** — `assets/logos/2027-new-mexico.png`: https://edd.newmexico.gov/ · https://edd.newmexico.gov/wp-content/uploads/2026/02/EDNM-logo-RGB.png
 
-- **Orange County Business Council** — `assets/logos/2027-ocbc.png`: https://www.prnewswire.com/news-releases/ocbc-launches-reopen-oc-safely-as-a-resource-to-help-oc-businesses-safely-reopen-301067477.html · https://mma.prnewswire.com/media/1174343/OCBC_Logo.jpg?p=facebook
 
-- **Left Lane Capital** — `assets/logos/2027-left-lane.svg`: https://www.leftlane.com/ · https://cdn.prod.website-files.com/60f1a7dcfadff39642c48e55/610dafbde53d992d413d6d70_LeftLane_Adjusted%201.svg
