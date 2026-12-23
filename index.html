@@ -34,6 +34,18 @@
 .panel-agenda-card .panel-status{margin:auto 0 0;font-size:12px;color:var(--muted);font-weight:600}
 @media(max-width:700px){.panel-agenda{padding:15px 0 24px;margin-bottom:26px}.panel-agenda h3{font-size:23px}.panel-agenda-grid{grid-template-columns:1fr;gap:12px}.panel-agenda-card{padding:17px 18px}.panel-agenda-card h4{font-size:18px;margin-bottom:13px}}
 </style>
+<style>
+.flyer-dialog{border:1px solid var(--line);border-radius:12px;padding:18px 22px 20px;width:min(560px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 28px);background:#fff;color:var(--ink);box-shadow:0 20px 70px #092c2450;overflow:auto}
+.flyer-dialog::backdrop{background:rgba(8,32,28,.70)}
+.flyer-dialog-header{display:flex;gap:14px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.flyer-dialog-header h3{font-size:19px;letter-spacing:-.4px}
+.flyer-close{border:1px solid var(--line);border-radius:50%;background:white;color:var(--ink);width:36px;height:36px;font-size:23px;line-height:1;cursor:pointer;flex-shrink:0}
+.flyer-preview{display:flex;justify-content:center;align-items:center;min-height:44px}
+.flyer-preview svg{display:block;width:min(100%,346px,34.63dvh);height:auto;aspect-ratio:3690/7246;box-shadow:0 1px 8px #102f2820}
+.flyer-dialog-footer{display:flex;justify-content:center;margin-top:14px;font-size:13px}
+.flyer-dialog-footer a{color:var(--green);text-decoration:underline;text-underline-offset:3px;font-weight:600}
+@media(max-width:600px){.flyer-dialog{padding:14px 15px 16px;width:calc(100vw - 24px)}.flyer-preview svg{width:min(100%,33.61dvh)}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,7 +55,7 @@
 <section id="about" class="section about"><div><p class="eyebrow">ABOUT THE SUMMIT</p><h2>PEN Corporate<br>Innovation Summit</h2></div><div class="about-copy"><p class="lead">PEN CIS is an annual summit held each January in Silicon Valley for corporate venture capital teams, investors, startups and government organizations from the US and APAC.</p><p>The 2027 summit brings together investment and US market expansion perspectives across four technology tracks. The program includes panels, startup presentations, investor reverse pitches and networking.</p><div class="numbers"><div><strong>4</strong><span>Technology Tracks</span></div><div><strong>2</strong><span>Parallel Event Halls</span></div><div><strong>60</strong><span>Planned Startup Pitches</span></div></div></div></section>
 <section class="tracks section"><div class="section-heading"><div><p class="eyebrow">WHAT TO EXPECT</p><h2>2027 Technology Tracks</h2></div><p>Four technology tracks across two parallel halls.<br>Investors and partner organizations also present reverse pitches.</p></div><div class="track-grid"><article><span class="track-time">MORNING · 1F</span><h3>AI &amp;<br>Digital Tech</h3></article><article><span class="track-time">MORNING · 2F</span><h3>Bio &amp;<br>Healthcare</h3></article><article><span class="track-time">AFTERNOON · 1F</span><h3>Advanced Tech<br>&amp; Robotics</h3></article><article><span class="track-time">AFTERNOON · 2F</span><h3>Greentech &amp;<br>Social Impact</h3></article></div></section>
 <section id="pitch" class="section pitch" aria-labelledby="pitch-title"><div class="pitch-layout"><div class="pitch-intro"><p class="eyebrow">STARTUP PITCH APPLICATIONS</p><h2 id="pitch-title">Apply to Pitch at PEN CIS 2027</h2><p class="pitch-description">Apply to present your startup at PEN CIS 2027. Submit your company and presenter details, along with your IR deck, in one application form.</p></div><div class="pitch-apply"><h3>Startup Pitch Application</h3><p>Complete your application and upload your IR deck using the form below.</p><a class="button" href="https://forms.gle/S96FrDmmGSXKpTeV7" target="_blank" rel="noopener">Apply to Pitch <span aria-hidden="true">↗</span></a></div></div></section>
-<section id="program" class="section program"><div class="section-heading"><div><p class="eyebrow">JANUARY 8, 2027 · PACIFIC TIME</p><h2>2027 Program</h2></div><a class="outline" href="assets/PEN_CIS_2027_flyer-participants-2027.svg" target="_blank" rel="noopener">View Event Flyer</a></div><div class="panel-agenda" aria-labelledby="panel-agenda-title"><h3 id="panel-agenda-title">Panel Talk Agenda</h3><div class="panel-agenda-grid">
+<section id="program" class="section program"><div class="section-heading"><div><p class="eyebrow">JANUARY 8, 2027 · PACIFIC TIME</p><h2>2027 Program</h2></div><a class="outline" id="view-event-flyer" aria-haspopup="dialog" href="assets/PEN_CIS_2027_flyer-participants-2027.svg" target="_blank" rel="noopener">View Event Flyer</a></div><div class="panel-agenda" aria-labelledby="panel-agenda-title"><h3 id="panel-agenda-title">Panel Talk Agenda</h3><div class="panel-agenda-grid">
 <article class="panel-agenda-card"><p class="panel-track">Morning · 1F · AI &amp; Digital Tech</p><h4>How AI Startups Can Win U.S. Customers and Investors</h4><p class="panel-status">Panelists: To Be Announced</p></article>
 <article class="panel-agenda-card"><p class="panel-track">Morning · 2F · Bio &amp; Healthcare</p><h4>From First Meeting to U.S. Healthcare Deals: What APAC Innovators Need to Show</h4><p class="panel-status">Panelists: To Be Announced</p></article>
 <article class="panel-agenda-card"><p class="panel-track">Afternoon · 1F · Advanced Tech &amp; Robotics</p><h4>From Demo to Deployment: Scaling Robotics and Physical AI Across Markets</h4><p class="panel-status">Panelists: To Be Announced</p></article>
@@ -57,5 +69,44 @@
 <section class="contact section"><p class="eyebrow light">PEN CIS 2027 RSVP</p><h2>Join PEN CIS 2027</h2><p>Register for PEN CIS 2027 on Eventbrite. For sponsorship and event inquiries, contact PEN Ventures.</p><a class="button lime" href="https://www.eventbrite.com/e/2005678150339?aff=oddtdtcreator" target="_blank" rel="noopener">RSVP on Eventbrite</a><p class="contact-pitch">Applying to pitch? <a href="#pitch">Complete the startup pitch application.</a></p><a class="email" href="mailto:contact@pen.ventures">contact@pen.ventures</a></section>
 </main>
 <footer><a class="footer-brand company-brand" href="https://www.pen.ventures/" target="_blank" rel="noopener" aria-label="PEN Ventures official website"><img src="assets/pen-ventures-logo.png" alt="PEN Ventures" loading="lazy" decoding="async"><span>PEN Corporate Innovation Summit</span></a><div><a href="https://www.pen.ventures/" target="_blank" rel="noopener">PEN Ventures</a><a href="tel:+82269562043">+82-2-6956-2043</a><span>© 2027 PEN Ventures</span></div></footer>
+<dialog id="event-flyer-dialog" class="flyer-dialog" aria-labelledby="event-flyer-title">
+<div class="flyer-dialog-header"><h3 id="event-flyer-title">PEN CIS 2027 Event Flyer</h3><form method="dialog"><button class="flyer-close" aria-label="Close flyer" type="submit">×</button></form></div>
+<div id="event-flyer-preview" class="flyer-preview" aria-live="polite"><p>Loading flyer…</p></div>
+<div class="flyer-dialog-footer"><a href="assets/PEN_CIS_2027_flyer-participants-2027.svg" target="_blank" rel="noopener">Open full-size flyer ↗</a></div>
+</dialog>
+<script>
+(()=>{
+ const trigger=document.getElementById('view-event-flyer');
+ const dialog=document.getElementById('event-flyer-dialog');
+ const preview=document.getElementById('event-flyer-preview');
+ if(!trigger||!dialog||!preview||typeof dialog.showModal!=='function')return;
+ let pending=false;
+ trigger.addEventListener('click',async event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  if(!dialog.open)dialog.showModal();
+  if(preview.querySelector('svg')||pending)return;
+  pending=true;
+  try{
+   const response=await fetch(trigger.href);
+   if(!response.ok)throw Error('Flyer unavailable');
+   const doc=new DOMParser().parseFromString(await response.text(),'image/svg+xml');
+   const svg=doc.documentElement;
+   if(svg.localName!=='svg')throw Error('Invalid flyer');
+   for(const image of svg.querySelectorAll('image')){
+    const href=image.getAttribute('href');
+    if(href)image.setAttribute('href',new URL(href,response.url).href);
+   }
+   const node=document.importNode(svg,true);
+   node.setAttribute('role','img');node.setAttribute('aria-label','PEN CIS 2027 event flyer');
+   preview.replaceChildren(node);
+  }catch{
+   preview.textContent='The preview could not load. Please open the full-size flyer below.';
+  }finally{pending=false;}
+ });
+ dialog.addEventListener('click',event=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+ dialog.addEventListener('close',()=>trigger.focus());
+})();
+</script>
 <script src="script.js?v=afternoon-20261216"></script>
 </body></html>
