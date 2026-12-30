@@ -16,7 +16,6 @@ const rows=[
 {hall:'2',time:'1:00–1:10 PM',name:'Keynote',detail:'Greentech & Social Impact'},
 {hall:'2',time:'1:10–1:30 PM',name:'Panel Talk',detail:'Greentech & Social Impact'},
 {hall:'2',time:'1:30–2:45 PM',name:'Startup & Partner Pitches',detail:'Startup and partner presentations'},
-{hall:'2',time:'2:45–2:50 PM',name:'Transition',detail:''},
 {hall:'2',time:'2:50–3:40 PM',name:'Reverse Pitches',detail:'VCs, agencies, state governments & service providers'},
 {hall:'2',time:'3:40–4:00 PM',name:'2F Closing & Transition',detail:'The 1F networking session continues until 6:00 PM.'},
 {hall:'2',time:'4:00 PM',name:'2F Program Ends',detail:'The 1F program continues until 6:00 PM.'}];
